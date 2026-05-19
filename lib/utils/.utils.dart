@@ -1,0 +1,1 @@
+//* funciones para limpiar la pantalla de la consola, validar correos o dar formato a fechas.
