@@ -1,1 +1,0 @@
-//* los menús con print() y capturas lo que escribe el usuario con stdin.readLineSync()
